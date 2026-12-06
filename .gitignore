@@ -1,0 +1,11 @@
+output/
+*.mp4
+*.mkv
+*.m4a
+*.mov
+*.avi
+*.webm
+__pycache__/
+*.py[cod]
+.venv/
+venv/
